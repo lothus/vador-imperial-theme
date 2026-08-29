@@ -1,0 +1,22 @@
+{
+  "name": "darth-vador-theme",
+  "displayName": "Darth Vador Theme",
+  "description": "A dark VS Code theme inspired by Darth Vader and the Galactic Empire.",
+  "version": "0.0.1",
+  "publisher": "lothus",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Darth Vador",
+        "uiTheme": "vs-dark",
+        "path": "./themes/darth-vador-color-theme.json"
+      }
+    ]
+  }
+}
