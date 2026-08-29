@@ -1,18 +1,69 @@
-# Darth Vador Theme
+# Darth Vador Imperial Theme
 
-A dark Visual Studio Code theme based on a Darth Vader and Galactic Empire Fish shell palette.
+A deep-black Visual Studio Code theme inspired by Darth Vader, his armor, and the stark control panels of the Galactic Empire.
 
-## Palette
+The theme began as a Fish terminal color scheme and carries the same focused palette throughout the VS Code interface, editor, syntax highlighting, integrated terminal, Git decorations, and diagnostics.
 
-- Sith red: `#FF0000`
-- Bright red: `#FF5555`
-- Imperial life-support blue: `#00A6B2`
-- White: `#FFFFFF`
-- Silver: `#DDDDDD`
-- Light grey: `#BBBBBB`
-- Dark grey: `#555555`
-- Command-deck black: `#080808`
+## Features
 
-## Try it locally
+- Command-deck black editor and interface backgrounds
+- Sith red keywords, errors, active elements, and cursor
+- Imperial life-support blue functions, operators, links, and information states
+- White and silver text for strong readability
+- Muted grey comments and secondary interface elements
+- Matching integrated-terminal ANSI colors
+- Semantic highlighting for modern language extensions
 
-Open this folder in VS Code and press `F5` to launch an Extension Development Host. In the new window, select **Preferences: Color Theme** and choose **Darth Vador**.
+## Imperial palette
+
+| Color | Hex | Role |
+| --- | --- | --- |
+| Sith red | `#FF0000` | Keywords, errors, cursor, and active accents |
+| Bright red | `#FF5555` | Constants, warnings, and secondary accents |
+| Life-support blue | `#00A6B2` | Functions, operators, links, and Git changes |
+| White | `#FFFFFF` | Strong foreground text and type names |
+| Silver | `#DDDDDD` | Primary editor text and parameters |
+| Light grey | `#BBBBBB` | Strings and secondary text |
+| Dark grey | `#555555` | Comments and inactive elements |
+| Command-deck black | `#080808` | Editor and terminal background |
+
+## Installation
+
+### From a VSIX file
+
+1. Download or build `darth-vador-theme-0.0.1.vsix`.
+2. Open the Extensions view in VS Code.
+3. Select the **Views and More Actions** menu (`...`).
+4. Choose **Install from VSIX...** and select the file.
+
+You can also install it from a terminal:
+
+```bash
+code --install-extension darth-vador-theme-0.0.1.vsix
+```
+
+Then open **Preferences: Color Theme** from the Command Palette and select **Darth Vador**.
+
+## Development
+
+Clone the repository and open it in VS Code:
+
+```bash
+git clone https://github.com/lothus/vador-imperial-theme.git
+cd vador-imperial-theme
+code .
+```
+
+Press `F5` to launch an Extension Development Host, then select **Darth Vador** from **Preferences: Color Theme**.
+
+Build a new VSIX package with:
+
+```bash
+npx --yes @vscode/vsce package
+```
+
+## Repository
+
+[github.com/lothus/vador-imperial-theme](https://github.com/lothus/vador-imperial-theme)
+
+> “The Force is with you, young Skywalker. But you are not a Jedi yet.”

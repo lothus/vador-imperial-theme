@@ -4,6 +4,10 @@
   "description": "A dark VS Code theme inspired by Darth Vader and the Galactic Empire.",
   "version": "0.0.1",
   "publisher": "lothus",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lothus/vador-imperial-theme.git"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },
